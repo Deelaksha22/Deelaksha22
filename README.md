@@ -10,113 +10,110 @@ Computer Science Engineering Student | Java Developer | DSA Enthusiast | Web Dev
 
 ---
 
-## 👨‍💻 About Me
+## 🧑‍💻 About Me
 
-🎓 Third Year B.E. Computer Science Engineering Student
+I'm a Computer Science and Engineering student passionate about building software, learning modern technologies, and solving programming problems.
 
-💻 Passionate about Software Development
-
-🌱 Currently Learning
-
-- Java
-- Data Structures & Algorithms
-- Web Development
-- Git & GitHub
-
-🎯 Goal
-
-Become a Software Engineer and build impactful software.
+- 🎓 Pursuing **B.E. in Computer Science & Engineering**
+- 💻 Interested in **Software Development & Full-Stack Development**
+- 🌐 Currently building projects with **Python, Django, HTML, CSS & JavaScript**
+- 🧠 Strengthening my **Data Structures & Algorithms** skills
+- 🤖 Exploring **Artificial Intelligence & Generative AI**
+- 🔐 Interested in **Artificial Intelligence & Generative AI**
+- 🚀 Learning by building real-world projects
+- 📈 Focused on continuous improvement
 
 ---
 
-## 🚀 Tech Stack
+## 🛠️ Tech Stack
 
-<p align="center">
+### 👨‍💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,c,cpp,python"/>
-
-<img src="https://skillicons.dev/icons?i=html,css,javascript"/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
-
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js" />
 </p>
 
----
+### 🌐 Web Development
 
-## 📌 Featured Projects
-
-| Project | Description |
-|---------|-------------|
-| 🌐 Portfolio Website | Personal portfolio built using HTML, CSS & JavaScript |
-| 💻 Java DSA | Java solutions for DSA problems |
-| 🛒 E-Commerce Website | Responsive shopping website |
-| 📚 Student Management System | Java CRUD application |
-| 🎨 Mini Projects | Collection of frontend projects |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Deelaksha22&show_icons=true&theme=github_dark"/>
-
-<img height="170" src="https://streak-stats.demolab.com?user=Deelaksha22&theme=github-dark"/>
-
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,django" />
 </p>
 
----
+### 🗄️ Database & Tools
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Deelaksha22&theme=algolia&no-frame=true&margin-w=10" />
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite,mysql,git,github,vscode" />
 </p>
 
----
+### 🤖 AI & Data
 
-## 📈 Coding Profiles
-
-- 💻 GitHub: https://github.com/Deelaksha22
-- 🟡 LeetCode: https://leetcode.com/u/Deelaksha_22
-
----
-
-## 📫 Connect With Me
-
-<p align="left">
-
-<a href=www.linkedin.com/in/deelaksha-nj>
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href=deelaksha22@gmail.com>
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
 </p>
 
----
+**Currently exploring:**
 
-## 🎯 2026 Goals
-
-- ✅ Master Java
-- ✅ Complete DSA
-- ✅ Build Full Stack Projects
-- ✅ Contribute to Open Source
-- ✅ Secure a Software Development Internship
+- Generative AI
+- Machine Learning
+- Databricks
+- Data Analytics
 
 ---
-<div align="center">
 
-### ⭐ Thanks for visiting my profile!
+# 🚀 Featured Projects
 
-*"Keep learning, keep building, and never stop improving."*
+## 🎓 Student Management System
 
-</div>
+A full-stack student management application built using Django.
 
-<p align="center">
+### Features
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C4FF,100:6A5ACD&height=120&section=footer"/>
+- ➕ Add students
+- 📋 View student records
+- 🗑️ Delete students
+- 🔐 Django Admin Panel
+- 🗄️ SQLite database
+- 🔄 Frontend-backend API communication
+- 📱 Responsive interface
 
-</p>
+**Tech:** Python • Django • HTML • CSS • JavaScript • SQLite
+
+🔗 **Repository:**  
+https://github.com/Deelaksha22/student-management-system-1
+
+---
+
+## 🌐 Web Development Projects
+
+I'm also building frontend and full-stack projects to strengthen my practical development skills.
+
+### Areas I'm working on
+
+- Responsive websites
+- Navigation systems
+- Forms and UI design
+- E-commerce interfaces
+- JavaScript applications
+- Django applications
+- API integration
+
+---
+
+# 📚 Currently Learning
+
+```text
+Data Structures & Algorithms
+        ↓
+Advanced Python
+        ↓
+JavaScript
+        ↓
+Django
+        ↓
+REST APIs
+        ↓
+React
+        ↓
+Full-Stack Development
+        ↓
+Cloud & Deployment
