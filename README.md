@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://leetcode.com/u/Deelaksha_22/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
@@ -82,12 +82,6 @@ I enjoy transforming ideas into functional applications while continuously impro
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/Deelaksha22">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Deelaksha22&repo=SaiKet-Internship-Task&theme=tokyonight&hide_border=true" />
-</a>
-
 </div>
 
 ### Other Projects
@@ -118,7 +112,7 @@ I believe strong problem-solving skills are essential for becoming a good softwa
 
 <div align="center">
 
-<a href="YOUR_LEETCODE_URL">
+<a href="https://leetcode.com/u/Deelaksha_22/">
 <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
